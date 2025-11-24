@@ -1,0 +1,20 @@
+v0.5 - 2015-02-23
+- Rename Rechability classes to avoid duplicate symbols
+- Support for the following architectures: armv7, armv7s, arm64, i386, x86_64
+
+v0.4 - 2015-02-16
+- Hard reset of endpoints
+- Imporoved support for PlivoEndpoint delegates
+- Fixed crash on calling login() multiple times
+- Disabled default debug logging
+- Bug fix: onLogout delegate not being called when the endpoint logs out
+
+v0.3 - 2013-10-26
+- Get SIP Call ID
+- Bug fix : hangup invalid call causing app to crash
+- Improvement : Build SIP URI if user only supply digit as call destination
+- Bug fix : onOutgoingCallInvalid delegate causing app to crash
+- Bug fix : delegate/notification creating new call object. We should use existing call object
+
+v0.2 - 2013-10-09
+- Receive incoming custom SIP headers

@@ -1,0 +1,27 @@
+#define PJ_CONFIG_IPHONE 1
+
+//#define PJ_MAX_LOG_LEVEL 0
+//#define PJ_DEBUG 0
+
+#ifdef PJ_HAS_SETJMP_H
+#undef PJ_HAS_SETJMP_H
+#endif
+
+#ifdef PJ_IPHONE_OS_HAS_MULTITASKING_SUPPORT
+#undef PJ_IPHONE_OS_HAS_MULTITASKING_SUPPORT
+#endif
+
+#ifdef PJMEDIA_HAS_WEBRTC_AEC
+#undef PJMEDIA_HAS_WEBRTC_AEC
+#endif
+
+#define PJ_IPHONE_OS_HAS_MULTITASKING_SUPPORT 0
+#define PJ_HAS_SETJMP_H 0
+#define PJMEDIA_HAS_SRTP 0
+#define PJMEDIA_HAS_WEBRTC_AEC 0
+
+#define PJMEDIA_ADD_BANDWIDTH_TIAS_IN_SDP 0
+
+//#define NDEBUG
+
+#include <pj/config_site_sample.h>
